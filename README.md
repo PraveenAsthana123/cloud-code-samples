@@ -1,22 +1,72 @@
-# Code Templates for Google Cloud Code
+# cloud-code-samples
 
-## What is Google Cloud Code
+> Purpose: NOT DOCUMENTED in package.json. Add a one-line description.
 
-Building highly scalable applications with Kubernetes can be hard.
-Google Cloud Code extends your IDE so that you can continuously deploy to a cluster, edit and debug just like you were working with local code.
-Spend less time learning about configuration and management of your app - and spend more time to focus on writing and evolving your code.
+> Generated from the repository code on 2026-12-24. Facts only; items marked NOT DOCUMENTED / NOT RUN were not found or not executed.
 
-## What's in this repo
+## At a glance
 
-Code templates for easy Getting-Started experience with Google Cloud Code in Python, Java, Nodejs, Go and .NET Core.
-We support two IDEs: Visual Studio Code and IntelliJ.
+| Item | Status |
+|---|---|
+| Pages found | 0 |
+| API routes found | 0 |
+| Database | none detected |
+| Local AI (Ollama) referenced in code | no |
+| Tests present | yes |
+| CI workflow | no |
+| Dockerfile | no |
+| Lockfile | NO LOCKFILE |
+| Install + build (this audit) | NOT RUN (no package.json) |
+| Tailwind in dependencies | no |
 
-![Create New Application](https://cloud.google.com/code/docs/vscode/images/create-new-app.gif)
+## Run it
 
-## Useful Links
+```bash
+npm install
+```
 
-- [Cloud Code for VS Code](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.cloudcode)
-- [Cloud Code for IntelliJ](https://plugins.jetbrains.com/plugin/8079-cloud-code)
-- [Cloud Code Docs](https://cloud.google.com/code/docs/)
-- [Cloud Code for VS Code Repo](https://github.com/GoogleCloudPlatform/cloud-code-vscode)
-- [Cloud Code for IntelliJ Repo](https://github.com/GoogleCloudPlatform/cloud-code-intellij)
+Default URL: NOT DOCUMENTED (no -p in scripts)
+
+## Configuration
+
+Environment variable names read by the code (copy `.env.example`, fill values yourself; never commit secrets):
+
+- `E2E_URL`
+- `GUESTBOOK_API_ADDR`
+- `GUESTBOOK_DB_ADDR`
+- `PORT`
+
+## Pages
+
+
+## API routes
+
+None found.
+
+## Technology stack
+
+
+Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
+
+## Architecture
+
+Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
+
+### Request flow
+
+```mermaid
+flowchart LR
+  B[Browser] --> P[Next.js page] --> R[API route]
+```
+
+More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
+
+## Known gaps
+
+- No lockfile: builds are not reproducible.
+- No CI workflow.
+- Security review, load test and accessibility audit: NOT RUN.
+
+## License
+
+Private repository. No licence granted.
